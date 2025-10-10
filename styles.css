@@ -61,10 +61,7 @@
     flex-direction: column;
     line-height: 1.6;
   }
-  
-  
-  
-  
+   
   
   
   
@@ -460,4 +457,38 @@
       background: #4caf50;
       pointer-events: none;
     }
+  }
+
+.containerInfo{
+  margin: 2rem 7rem;
+  section{
+    margin-top: 2rem;
+    padding-left: 3rem;
+    border-radius: 1rem;
+  }  
+  ul {
+    padding-left: 1rem;
+    list-style-type: none;
+  }
+  
+  ul li:before {
+    background-image: url(./check-svgrepo-com.svg);
+    content: "✔️" ;
+    
+    padding-right: 10px;
+}
+}
+
+
+
+  .job-info{
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+   a{
+    text-decoration: none;
+    color: var(--text-primary);
+    
+    
+  }
   }
